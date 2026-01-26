@@ -116,20 +116,6 @@ Passionate about creating seamless user experiences through minimalist design an
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=angelmora2004&show_icons=true&hide_border=true&bg_color=1a1a1a&title_color=ffffff&icon_color=888888&text_color=aaaaaa&include_all_commits=true&count_private=true" />
-  <img src="https://github-readme-stats.vercel.app/api?username=angelmora2004&show_icons=true&hide_border=true&bg_color=1a1a1a&title_color=ffffff&icon_color=888888&text_color=aaaaaa&include_all_commits=true&count_private=true" width="400" />
-</picture>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=angelmora2004&hide_border=true&background=1a1a1a&stroke=333333&ring=ffffff&fire=888888&currStreakNum=ffffff&sideNums=aaaaaa&currStreakLabel=888888&sideLabels=666666&dates=555555" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=angelmora2004&hide_border=true&background=1a1a1a&stroke=333333&ring=ffffff&fire=888888&currStreakNum=ffffff&sideNums=aaaaaa&currStreakLabel=888888&sideLabels=666666&dates=555555" width="400" />
-</picture>
-
-<br><br>
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=angelmora2004&bg_color=1a1a1a&color=888888&line=ffffff&point=444444&area=true&hide_border=true&hide_title=true&area_color=2a2a2a" width="90%"/>
 
 </div>
