@@ -10,11 +10,17 @@
 <br/>
 
 <div align="center">
-  <a href="https://linkedin.com/in/angelmora-dev">LINKEDIN ↗</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:alexandermb@live.com">EMAIL ↗</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/angelmora2004">GITHUB ↗</a>
+  <a href="https://linkedin.com/in/angelmora-dev" title="LinkedIn" aria-label="LinkedIn">
+    <img src="https://cdn.simpleicons.org/linkedin/C9C3D6" height="22" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:alexandermb@live.com" title="Email" aria-label="Email">
+    <img src="https://api.iconify.design/lucide/mail.svg?color=%23C9C3D6" height="22" alt="Email" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/angelmora2004" title="GitHub" aria-label="GitHub">
+    <img src="https://cdn.simpleicons.org/github/C9C3D6" height="22" alt="GitHub" />
+  </a>
 </div>
 
 <br/>
