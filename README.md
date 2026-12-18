@@ -11,15 +11,15 @@
 
 <div align="center">
   <a href="https://linkedin.com/in/angelmora-dev" title="LinkedIn" aria-label="LinkedIn">
-    <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/social%20media/linkedin/linkedin.svg" height="25" alt="LinkedIn" />
+    <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%230A66C2" height="30" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:alexandermb@live.com" title="Email" aria-label="Email">
-    <img src="https://api.iconify.design/lucide/mail.svg?color=%23C9C3D6" height="25" alt="Email" />
+    <img src="https://api.iconify.design/lucide/mail.svg?color=%23C9C3D6" height="30" alt="Email" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/angelmora2004" title="GitHub" aria-label="GitHub">
-    <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/github/github.svg" height="25" alt="GitHub" />
+    <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/github/github-light.svg" height="30" alt="GitHub" />
   </a>
 </div>
 
