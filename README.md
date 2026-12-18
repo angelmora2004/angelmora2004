@@ -11,15 +11,15 @@
 
 <div align="center">
   <a href="https://linkedin.com/in/angelmora-dev" title="LinkedIn" aria-label="LinkedIn">
-    <img src="https://cdn.simpleicons.org/linkedin/C9C3D6" height="22" alt="LinkedIn" />
+    <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/social%20media/linkedin/linkedin.svg" height="25" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:alexandermb@live.com" title="Email" aria-label="Email">
-    <img src="https://api.iconify.design/lucide/mail.svg?color=%23C9C3D6" height="22" alt="Email" />
+    <img src="https://api.iconify.design/lucide/mail.svg?color=%23C9C3D6" height="25" alt="Email" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/angelmora2004" title="GitHub" aria-label="GitHub">
-    <img src="https://cdn.simpleicons.org/github/C9C3D6" height="22" alt="GitHub" />
+    <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/github/github.svg" height="25" alt="GitHub" />
   </a>
 </div>
 
@@ -59,12 +59,40 @@
     <td width="50%" valign="top">
       <sub>01 / INTERFACE & EXPERIENCE</sub>
       <br/><br/>
-      <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,astro,tailwind,figma&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Vue, Astro, Tailwind and Figma" />
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/javascript/javascript.svg" height="42" alt="JavaScript" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/typescript/typescript.svg" height="42" alt="TypeScript" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/react/react.svg" height="42" alt="React" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/nextjs/nextjs-light.svg" height="42" alt="Next.js" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/vuejs/vuejs.svg" height="42" alt="Vue.js" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/astro/astro-light.svg" height="42" alt="Astro" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/tailwindcss/tailwindcss.svg" height="42" alt="Tailwind CSS" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/figma/figma.svg" height="42" alt="Figma" />
     </td>
     <td width="50%" valign="top">
       <sub>02 / SYSTEMS & DATA</sub>
       <br/><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,java,postgres,prisma,firebase,docker,git&theme=dark" alt="Node.js, Express, Java, PostgreSQL, Prisma, Firebase, Docker and Git" />
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/nodejs/nodejs.svg" height="42" alt="Node.js" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/expressjs/expressjs.svg" height="42" alt="Express" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/java/java.svg" height="42" alt="Java" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/postgresql/postgresql.svg" height="42" alt="PostgreSQL" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/prisma/prisma.svg" height="42" alt="Prisma" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/firebase/firebase.svg" height="42" alt="Firebase" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/docker/docker.webp" height="42" alt="Docker" />
+      &nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/dheereshag/coloured-icons/master/public/logos/technology/git/git.svg" height="42" alt="Git" />
     </td>
   </tr>
 </table>
