@@ -10,9 +10,9 @@
 <br/>
 
 <div align="center">
-      <td align="center" valign="middle"><a href="https://linkedin.com/in/angelmora-dev" title="LinkedIn" aria-label="LinkedIn"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" width="48" height="48" alt="LinkedIn" /></a></td>
-      <td align="center" valign="middle"><a href="mailto:alexandermb@live.com" title="Email" aria-label="Email"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" width="48" height="48" alt="Email" /></a></td>
-      <td align="center" valign="middle"><a href="https://github.com/angelmora2004" title="GitHub" aria-label="GitHub"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Github.svg" width="48" height="48" alt="GitHub" /></a></td>
+      <td align="center" valign="middle" style="padding: 0 10px;"><a href="https://linkedin.com/in/angelmora-dev" title="LinkedIn" aria-label="LinkedIn"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" width="48" height="48" alt="LinkedIn" /></a></td>
+      <td align="center" valign="middle" style="padding: 0 10px;"><a href="mailto:alexandermb@live.com" title="Email" aria-label="Email"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" width="48" height="48" alt="Email" /></a></td>
+      <td align="center" valign="middle" style="padding: 0 10px;"><a href="https://github.com/angelmora2004" title="GitHub" aria-label="GitHub"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Github.svg" width="48" height="48" alt="GitHub" /></a></td>
 </div>
 
 <br/>
