@@ -1,161 +1,139 @@
+<!--
+  OBSIDIAN® — PERSONAL DEVELOPER IDENTITY
+  Angel Mora / Ecuador / 2026
+-->
+
 <div align="center">
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=300&size=40&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=60&lines=ANGEL+MORA" alt="Name" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=200&size=16&duration=4000&pause=2000&color=888888&center=true&vCenter=true&repeat=true&width=450&height=25&lines=Frontend+Developer;Crafting+elegant+digital+experiences;Building+the+future+of+the+web" alt="Typing" />
-
-<br><br>
-
-<a href="https://linkedin.com/in/angel-mora-14079a365"><img src="https://img.shields.io/badge/LinkedIn-1a1a1a?style=flat-square&logo=linkedin&logoColor=888888" alt="LinkedIn"/></a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="mailto:alexandermb@live.com"><img src="https://img.shields.io/badge/Email-1a1a1a?style=flat-square&logo=gmail&logoColor=888888" alt="Email"/></a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="https://github.com/angelmora2004"><img src="https://img.shields.io/badge/GitHub-1a1a1a?style=flat-square&logo=github&logoColor=888888" alt="GitHub"/></a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=333333&height=1" width="50%"/>
-
+  <img src="./assets/obsidian-identity.svg" width="100%" alt="Angel Mora — Obsidian Digital Identity" />
 </div>
 
-<br>
+<br/>
 
 <div align="center">
-
-<h3>About</h3>
-
-<p>
-I'm <strong>Angel</strong>, a Frontend Developer based in <strong>Ecuador</strong>.<br>
-Passionate about creating seamless user experiences through minimalist design and clean code.
-</p>
-
-<img src="https://img.shields.io/badge/Focus-React%20%7C%20TypeScript%20%7C%20Next.js-1a1a1a?style=flat-square&labelColor=1a1a1a&color=333333"/>
-
+  <a href="https://linkedin.com/in/angelmora-dev">LINKEDIN ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:alexandermb@live.com">EMAIL ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/angelmora2004">GITHUB ↗</a>
 </div>
 
-<br>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=333333&height=1" width="50%"/></p>
-
-<br>
+<br/>
 
 <div align="center">
+  <sub>INDEPENDENT MINDSET &nbsp; / &nbsp; ENGINEERING DISCIPLINE &nbsp; / &nbsp; DESIGN SENSIBILITY</sub>
+</div>
 
-<h3>Technologies</h3>
-
-<br>
+---
 
 <table>
-<tr>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="36" height="36"/>
-<br><sub>JavaScript</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="36" height="36"/>
-<br><sub>TypeScript</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="36" height="36"/>
-<br><sub>React</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="36" height="36"/>
-<br><sub>Next.js</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="36" height="36"/>
-<br><sub>Vue.js</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/astro/astro-original.svg" width="36" height="36"/>
-<br><sub>Astro</sub>
-</td>
-</tr>
-<tr>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36"/>
-<br><sub>Tailwind</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="36" height="36"/>
-<br><sub>Node.js</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" height="36"/>
-<br><sub>Java</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36"/>
-<br><sub>Git</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="36" height="36"/>
-<br><sub>Figma</sub>
-</td>
-<td align="center" width="100" height="90">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" height="36"/>
-<br><sub>VS Code</sub>
-</td>
-</tr>
+  <tr>
+    <td width="58%" valign="top">
+      <sub>01 &nbsp;—&nbsp; THE PERSON BEHIND THE CODE</sub>
+      <h2>Building digital things<br/>with intention.</h2>
+      I'm Angel, an Information Technology Engineer from Ecuador. I work across frontend and backend development, with a particular interest in the craft of interfaces and the systems behind them.
+      <br/><br/>
+      I enjoy turning complex ideas into clear, useful experiences — balancing thoughtful visual design with maintainable engineering.
+    </td>
+    <td width="42%" valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api?username=angelmora2004&show_icons=true&hide_border=true&bg_color=111116&title_color=D8D2E2&text_color=A6A2AE&icon_color=A99FC2&ring_color=A99FC2&include_all_commits=true" width="100%" alt="GitHub statistics" />
+    </td>
+  </tr>
 </table>
 
-</div>
-
-<br>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=333333&height=1" width="50%"/></p>
-
-<br>
+<br/>
 
 <div align="center">
-
-<h3>GitHub Stats</h3>
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=angelmora2004&bg_color=1a1a1a&color=888888&line=ffffff&point=444444&area=true&hide_border=true&hide_title=true&area_color=2a2a2a" width="90%"/>
-
+  <sub>02 &nbsp;—&nbsp; THE TECHNICAL LANDSCAPE</sub>
+  <h2>Tools of the trade.</h2>
+  <p><sub>SELECTED TECHNOLOGIES · CONTINUOUSLY EVOLVING</sub></p>
 </div>
 
-<br>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 / INTERFACE & EXPERIENCE</sub>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vue,astro,tailwind,figma&theme=dark" alt="JavaScript, TypeScript, React, Next.js, Vue, Astro, Tailwind and Figma" />
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 / SYSTEMS & DATA</sub>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,java,postgres,prisma,firebase,docker,git&theme=dark" alt="Node.js, Express, Java, PostgreSQL, Prisma, Firebase, Docker and Git" />
+    </td>
+  </tr>
+</table>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=333333&height=1" width="50%"/></p>
-
-<br>
+<br/>
 
 <div align="center">
-
-<h3>Currently Focused On</h3>
-
-<br>
-
-<img src="https://img.shields.io/badge/React%20Ecosystem-1a1a1a?style=flat-square&logo=react&logoColor=888888" height="28"/>
-&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Web%20Performance-1a1a1a?style=flat-square&logo=lighthouse&logoColor=888888" height="28"/>
-&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/UI%20%2F%20UX%20Design-1a1a1a?style=flat-square&logo=figma&logoColor=888888" height="28"/>
-&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Clean%20Architecture-1a1a1a?style=flat-square&logo=prettier&logoColor=888888" height="28"/>
-
+  <sub>03 &nbsp;—&nbsp; SELECTED WORK</sub>
+  <h2>Ideas, made tangible.</h2>
 </div>
 
-<br><br>
+<table>
+  <tr>
+    <td width="42%" valign="middle">
+      <a href="https://github.com/angelmora2004/firefox-startpage">
+        <img src="https://opengraph.githubassets.com/1/angelmora2004/firefox-startpage" width="100%" alt="Firefox Startpage repository preview" />
+      </a>
+    </td>
+    <td width="58%" valign="top">
+      <sub>PROJECT  /  001</sub>
+      <h3>Firefox Startpage</h3>
+      A personal start page for Firefox, designed to make the browser's first screen feel more intentional and personal.
+      <br/><br/>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+      <br/><br/>
+      <a href="https://github.com/angelmora2004/firefox-startpage">VIEW REPOSITORY ↗</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <div align="center">
+  <sub>04 &nbsp;—&nbsp; CURRENT CURIOSITIES</sub>
+  <h2>Beyond the interface.</h2>
+</div>
 
-<sub>
-<strong>Angel Mora</strong> · Frontend Developer · Ecuador
-</sub>
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <sub>01</sub><br/>
+      <strong>AI ENGINEERING</strong><br/>
+      <sub>Applied intelligence · AI-assisted workflows</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <sub>02</sub><br/>
+      <strong>SOFTWARE ARCHITECTURE</strong><br/>
+      <sub>Reliable systems · Clean foundations</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <sub>03</sub><br/>
+      <strong>PRODUCT & UI DESIGN</strong><br/>
+      <sub>Visual systems · Human experiences</sub>
+    </td>
+  </tr>
+</table>
 
-<br><br>
+<br/>
 
-<a href="https://linkedin.com/in/angel-mora-14079a365"><img src="https://img.shields.io/badge/-LinkedIn-1a1a1a?style=flat-square&logo=linkedin&logoColor=555555" height="20"/></a>
-&nbsp;
-<a href="mailto:alexandermb@live.com"><img src="https://img.shields.io/badge/-Email-1a1a1a?style=flat-square&logo=gmail&logoColor=555555" height="20"/></a>
-&nbsp;
-<a href="https://github.com/angelmora2004"><img src="https://img.shields.io/badge/-GitHub-1a1a1a?style=flat-square&logo=github&logoColor=555555" height="20"/></a>
+<div align="center">
+  <sub>05 &nbsp;—&nbsp; CONTRIBUTION TRACE</sub>
+  <h2>Consistency over noise.</h2>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=angelmora2004&bg_color=111116&color=A6A2AE&line=A99FC2&point=E7E1EF&area=true&area_color=514B60&hide_border=true&custom_title=" width="100%" alt="GitHub contribution activity graph" />
+</div>
 
+<br/>
+
+---
+
+<div align="center">
+  <sub>HAVE AN INTERESTING IDEA OR OPPORTUNITY?</sub>
+  <h3>Let's make something meaningful.</h3>
+  <a href="mailto:alexandermb@live.com">GET IN TOUCH ↗</a>
+  <br/><br/>
+  <sub>ANGEL MORA® &nbsp; · &nbsp; SOFTWARE ENGINEER &nbsp; · &nbsp; ECUADOR</sub>
+  <br/>
+  <sub>ENGINEERED WITH INTENTION. DESIGNED WITH PURPOSE.</sub>
 </div>
