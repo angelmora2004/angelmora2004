@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+<title id="title">Angel Mora — Obsidian Digital Identity</title>
+<desc id="desc">Editorial typographic identity in charcoal, bone white and muted lavender.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101014"/><stop offset=".58" stop-color="#17171e"/><stop offset="1" stop-color="#24232d"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#aaa1c8" stop-opacity=".22"/><stop offset="1" stop-color="#aaa1c8" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#aaa1c8" stroke-opacity=".10" stroke-width="1"/></pattern>
+  <pattern id="grain" width="120" height="120" patternUnits="userSpaceOnUse"><circle cx="8" cy="9" r=".7" fill="#fff" opacity=".13"/><circle cx="76" cy="31" r=".6" fill="#fff" opacity=".10"/><circle cx="44" cy="91" r=".7" fill="#fff" opacity=".09"/><circle cx="108" cy="105" r=".6" fill="#fff" opacity=".10"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="520" rx="4"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="520" fill="url(#bg)"/>
+  <rect width="1200" height="520" fill="url(#grid)"/>
+  <ellipse cx="890" cy="250" rx="420" ry="360" fill="url(#glow)"/>
+  <rect width="1200" height="520" fill="url(#grain)"/>
+  <path d="M54 54H1146M54 466H1146" stroke="#d8d3e2" stroke-opacity=".32"/>
+  <path d="M54 54V466M1146 54V466" stroke="#d8d3e2" stroke-opacity=".16"/>
+  <text x="76" y="88" fill="#c7c2d0" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">AM®  /  PERSONAL DEVELOPER IDENTITY</text>
+  <text x="1124" y="88" text-anchor="end" fill="#8e899b" font-family="monospace" font-size="11" letter-spacing="2">ECUADOR · 2026</text>
+  <text x="72" y="244" fill="#f1eef2" font-family="Arial,sans-serif" font-size="104" font-weight="700" letter-spacing="-7">ANGEL</text>
+  <text x="72" y="340" fill="#c9c3d6" font-family="Arial,sans-serif" font-size="104" font-weight="700" letter-spacing="-7">MORA<span fill="#a59bbd">.</span></text>
+  <text x="78" y="390" fill="#aaa5b3" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">SOFTWARE ENGINEER  /  DIGITAL CRAFT</text>
+  <text x="78" y="438" fill="#777481" font-family="monospace" font-size="10" letter-spacing="2">ENGINEERING WITH INTENTION. DESIGNING WITH PURPOSE.</text>
+  <text x="1118" y="356" text-anchor="end" fill="#f0edf4" font-family="Arial,sans-serif" font-size="260" font-weight="700" letter-spacing="-25" opacity=".075">AM</text>
+  <circle cx="1000" cy="202" r="104" fill="none" stroke="#c8bfd9" stroke-opacity=".38" stroke-width="1"/>
+  <circle cx="1000" cy="202" r="83" fill="none" stroke="#c8bfd9" stroke-opacity=".18" stroke-width="1" stroke-dasharray="2 8"/>
+  <path d="M1000 76V98M1000 306V328M874 202H896M1104 202H1126" stroke="#c8bfd9" stroke-opacity=".65"/>
+  <circle cx="1000" cy="202" r="4" fill="#c8bfd9"/>
+  <text x="1000" y="196" text-anchor="middle" fill="#d9d4e0" font-family="monospace" font-size="10" letter-spacing="3">DESIGN</text>
+  <text x="1000" y="216" text-anchor="middle" fill="#d9d4e0" font-family="monospace" font-size="10" letter-spacing="3">× LOGIC</text>
+  <text x="76" y="492" fill="#777481" font-family="monospace" font-size="10" letter-spacing="2">01 — IDENTITY</text>
+  <text x="1124" y="492" text-anchor="end" fill="#777481" font-family="monospace" font-size="10" letter-spacing="2">OBSIDIAN® / VOL. 001</text>
+</g>
+</svg>
