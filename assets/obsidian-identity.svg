@@ -1,15 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101014"/><stop offset="1" stop-color="#202027"/></linearGradient>
-  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#81759e" stop-opacity="0"/><stop offset=".5" stop-color="#c8bddf"/><stop offset="1" stop-color="#81759e" stop-opacity="0"/></linearGradient>
-  <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#aaa1b8" stroke-opacity=".075" stroke-width="1"/></pattern>
-  <radialGradient id="glow"><stop stop-color="#8876a9" stop-opacity=".28"/><stop offset="1" stop-color="#8876a9" stop-opacity="0"/></radialGradient>
+ <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".08"/></pattern>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f0eff0"/><stop offset="1" stop-color="#d8d6da"/></linearGradient>
 </defs>
-<rect width="1200" height="560" fill="url(#bg)"/><rect width="1200" height="560" fill="url(#grid)"/>
-<circle cx="980" cy="260" r="310" fill="url(#glow)"/>
-<path d="M72 76H1128M72 484H1128" stroke="url(#line)"/>
-<g fill="#bcb4c9" font-family="Arial,sans-serif" font-size="12" letter-spacing="4"><text x="74" y="54">INDEPENDENT DIGITAL PRACTICE</text><text x="1126" y="54" text-anchor="end">ECUADOR · 2026</text><text x="74" y="516">SOFTWARE ENGINEERING / INTERFACE DESIGN / AI</text><text x="1126" y="516" text-anchor="end">AM® — 001</text></g>
-<g fill="#f0edf4" font-family="Arial,sans-serif" font-weight="700"><text x="68" y="265" font-size="112" letter-spacing="-7">ANGEL</text><text x="68" y="370" font-size="112" letter-spacing="-7">MORA<tspan fill="#b9accf" font-size="48" baseline-shift="super" letter-spacing="-2">®</tspan></text></g>
-<path d="M76 405H540" stroke="#b9accf" stroke-width="2"/><text x="76" y="448" fill="#c7c0d0" font-family="Arial,sans-serif" font-size="19" letter-spacing="5">SOFTWARE ENGINEER</text>
-<g transform="translate(930 274)" fill="none" stroke="#c4b8d8"><circle r="116" stroke-opacity=".75"/><circle r="82" stroke-opacity=".5"/><path d="M-145 0H145M0-145V145M-82-82L82 82M82-82L-82 82" stroke-opacity=".5"/><rect x="-58" y="-58" width="116" height="116" transform="rotate(45)" stroke-width="1.5"/><circle r="7" fill="#c4b8d8"/></g>
+<rect width="1200" height="720" fill="#101012"/><rect width="1200" height="520" fill="url(#g)"/>
+<!-- modular brutalist composition -->
+<rect x="0" y="0" width="200" height="200" fill="#8062a8"/><path d="M200 0H400L300 200Z" fill="url(#paper)"/><path d="M400 0H600V200H500Z" fill="#8062a8"/><rect x="600" y="0" width="200" height="200" fill="#e7e5e8"/><path d="M800 0H1000V200H900Z" fill="#8062a8"/><path d="M1000 0H1200V200H1100Z" fill="#e7e5e8"/>
+<circle cx="100" cy="100" r="65" fill="#101012"/><circle cx="100" cy="100" r="34" fill="#8062a8"/>
+<path d="M200 200H400L300 400Z" fill="#e7e5e8"/><path d="M400 200H600L500 400Z" fill="#8062a8"/><path d="M600 200H800L700 400Z" fill="#e7e5e8"/><path d="M800 200H1000L900 400Z" fill="#8062a8"/><path d="M1000 200H1200V400H1000Z" fill="#e7e5e8"/>
+<rect x="0" y="200" width="200" height="200" fill="#e7e5e8"/><path d="M0 200L200 400H0Z" fill="#101012"/><path d="M0 400L200 200V400Z" fill="#8062a8"/>
+<path d="M200 400H400V520H200Z" fill="#8062a8"/><path d="M400 400H600V520H400Z" fill="#e7e5e8"/><path d="M600 400H800V520H600Z" fill="#101012" stroke="#e7e5e8" stroke-width="2"/><path d="M800 400H1000V520H800Z" fill="#8062a8"/><path d="M1000 400H1200V520H1000Z" fill="#e7e5e8"/>
+<circle cx="300" cy="460" r="45" fill="#101012"/><circle cx="300" cy="460" r="18" fill="#e7e5e8"/><path d="M440 420L560 520H440Z" fill="#101012"/><path d="M650 420L750 520H650Z" fill="#8062a8"/><circle cx="1100" cy="460" r="55" fill="#101012"/>
+<path d="M0 550H1200" stroke="#8062a8" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f0eef2"><text x="48" y="586" font-size="13" letter-spacing="5">ANGEL MORA®  /  DIGITAL PRACTICE</text><text x="48" y="672" font-size="84" font-weight="800" letter-spacing="-5">DESIGNING</text><text x="545" y="672" font-size="84" font-weight="800" letter-spacing="-5" fill="#9b7bc3">SYSTEMS.</text><text x="1150" y="585" font-size="13" text-anchor="end" letter-spacing="3">ECUADOR · 2026</text><text x="1150" y="692" font-size="12" text-anchor="end" letter-spacing="2" fill="#bcb7c4">SOFTWARE ENGINEER / FULL-STACK</text></g>
 </svg>
