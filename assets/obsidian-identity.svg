@@ -1,16 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
-<defs>
- <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".08"/></pattern>
- <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f0eff0"/><stop offset="1" stop-color="#d8d6da"/></linearGradient>
-</defs>
-<rect width="1200" height="720" fill="#101012"/><rect width="1200" height="520" fill="url(#g)"/>
-<!-- modular brutalist composition -->
-<rect x="0" y="0" width="200" height="200" fill="#8062a8"/><path d="M200 0H400L300 200Z" fill="url(#paper)"/><path d="M400 0H600V200H500Z" fill="#8062a8"/><rect x="600" y="0" width="200" height="200" fill="#e7e5e8"/><path d="M800 0H1000V200H900Z" fill="#8062a8"/><path d="M1000 0H1200V200H1100Z" fill="#e7e5e8"/>
-<circle cx="100" cy="100" r="65" fill="#101012"/><circle cx="100" cy="100" r="34" fill="#8062a8"/>
-<path d="M200 200H400L300 400Z" fill="#e7e5e8"/><path d="M400 200H600L500 400Z" fill="#8062a8"/><path d="M600 200H800L700 400Z" fill="#e7e5e8"/><path d="M800 200H1000L900 400Z" fill="#8062a8"/><path d="M1000 200H1200V400H1000Z" fill="#e7e5e8"/>
-<rect x="0" y="200" width="200" height="200" fill="#e7e5e8"/><path d="M0 200L200 400H0Z" fill="#101012"/><path d="M0 400L200 200V400Z" fill="#8062a8"/>
-<path d="M200 400H400V520H200Z" fill="#8062a8"/><path d="M400 400H600V520H400Z" fill="#e7e5e8"/><path d="M600 400H800V520H600Z" fill="#101012" stroke="#e7e5e8" stroke-width="2"/><path d="M800 400H1000V520H800Z" fill="#8062a8"/><path d="M1000 400H1200V520H1000Z" fill="#e7e5e8"/>
-<circle cx="300" cy="460" r="45" fill="#101012"/><circle cx="300" cy="460" r="18" fill="#e7e5e8"/><path d="M440 420L560 520H440Z" fill="#101012"/><path d="M650 420L750 520H650Z" fill="#8062a8"/><circle cx="1100" cy="460" r="55" fill="#101012"/>
-<path d="M0 550H1200" stroke="#8062a8" stroke-width="2"/>
-<g font-family="Arial,Helvetica,sans-serif" fill="#f0eef2"><text x="48" y="586" font-size="13" letter-spacing="5">ANGEL MORA®  /  DIGITAL PRACTICE</text><text x="48" y="672" font-size="84" font-weight="800" letter-spacing="-5">DESIGNING</text><text x="545" y="672" font-size="84" font-weight="800" letter-spacing="-5" fill="#9b7bc3">SYSTEMS.</text><text x="1150" y="585" font-size="13" text-anchor="end" letter-spacing="3">ECUADOR · 2026</text><text x="1150" y="692" font-size="12" text-anchor="end" letter-spacing="2" fill="#bcb7c4">SOFTWARE ENGINEER / FULL-STACK</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#fff" stroke-opacity=".075"/></pattern><clipPath id="round"><rect width="1200" height="850" rx="4"/></clipPath></defs>
+<g clip-path="url(#round)"><rect width="1200" height="850" fill="#111113"/><rect width="1200" height="590" fill="url(#grid)"/>
+<!-- oversized modular geometry inspired by Swiss/constructivist posters -->
+<rect x="0" y="0" width="210" height="210" fill="#8063a8"/><path d="M210 0H420L315 210Z" fill="#eeeef0"/><path d="M420 0H630V210H525Z" fill="#111113"/><path d="M630 0H840V210H630Z" fill="#8063a8"/><path d="M840 0H1050L945 210H840Z" fill="#eeeef0"/><rect x="1050" y="0" width="150" height="210" fill="#8063a8"/>
+<circle cx="105" cy="105" r="78" fill="#111113"/><circle cx="105" cy="105" r="40" fill="#8063a8"/>
+<path d="M0 210H210V420H0Z" fill="#eeeef0"/><path d="M0 210L210 420H0Z" fill="#111113"/><path d="M210 210H420V420H210Z" fill="#8063a8"/><path d="M210 210L420 420H210Z" fill="#111113"/><path d="M420 210H630V420H420Z" fill="#eeeef0"/><path d="M420 210L630 420H525Z" fill="#111113"/><path d="M630 210H840V420H630Z" fill="#111113" stroke="#eeeef0" stroke-width="2"/><path d="M630 315L735 210L840 315L735 420Z" fill="#8063a8"/><path d="M840 210H1050V420H840Z" fill="#eeeef0"/><path d="M840 210L1050 420H840Z" fill="#111113"/><path d="M1050 210H1200V420H1050Z" fill="#8063a8"/><circle cx="1125" cy="315" r="65" fill="#111113"/><circle cx="1125" cy="315" r="30" fill="#eeeef0"/>
+<path d="M0 420H210V590H0Z" fill="#8063a8"/><path d="M210 420H420V590H210Z" fill="#eeeef0"/><path d="M420 420H630V590H420Z" fill="#8063a8"/><path d="M630 420H840V590H630Z" fill="#eeeef0"/><path d="M840 420H1050V590H840Z" fill="#8063a8"/><path d="M1050 420H1200V590H1050Z" fill="#eeeef0"/>
+<path d="M0 420L210 590H0Z" fill="#111113"/><circle cx="315" cy="505" r="54" fill="#111113"/><circle cx="315" cy="505" r="22" fill="#8063a8"/><path d="M450 420L600 590H450Z" fill="#111113"/><path d="M650 420L800 590H650Z" fill="#111113"/><path d="M900 420A105 105 0 0 0 1050 525V420Z" fill="#111113"/>
+<path d="M48 626H1152" stroke="#8063a8" stroke-width="2"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="50" y="668" fill="#bda8d7" font-size="13" letter-spacing="5">ANGEL MORA®  /  DIGITAL PRACTICE</text><text x="50" y="772" fill="#f1eff2" font-size="112" font-weight="900" letter-spacing="-8">DIGITAL</text><text x="555" y="772" fill="#9a7abb" font-size="112" font-weight="900" letter-spacing="-8">CRAFT.</text><text x="1150" y="670" fill="#d7d3dc" font-size="13" text-anchor="end" letter-spacing="3">ECUADOR · 2026</text><text x="1150" y="810" fill="#d7d3dc" font-size="12" text-anchor="end" letter-spacing="3">SOFTWARE ENGINEER / FULL-STACK</text></g></g></svg>
